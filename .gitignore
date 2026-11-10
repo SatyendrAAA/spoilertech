@@ -2,3 +2,6 @@
 __pycache__/
 *.py[cod]
 portfolio/csv-cleaner/cleaned.csv
+
+# Local AI stack: never commit secrets
+local-ai-stack/.env
